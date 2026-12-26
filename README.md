@@ -1,5 +1,5 @@
 # Visual Search using VLM
-This project builds a vector database of tags for 5,000 images and allows users to search the database by input. It then displays the images that are most similar based on the tags.
+This project uses CLIP ViT-B/32 to embed 5,000 COCO images, stores the embeddings in a ChromaDB vector database, and allows users to search the database by text or image. Each query is embedded with the same model, and the images that are most similar based on cosine similarity are displayed.
 
 ## Run the prebuilt docker image
 
